@@ -40,4 +40,4 @@ The mixed Massachusetts and New Hampshire model led in Vermont F1 at 0.541. The 
 
 ## Individual Contributions
 
-I chose the project and data sources, designed the fine-tuning and evaluation comparisons, and selected the submission model. I used OpenAI Codex for syntax help, refactoring scripts into reusable functions, parsing metadata, automating downloads, and working through implementation bugs. [Attribution](ATTRIBUTION.md) documents the AI-assisted code and external sources.
+I chose the project and data sources, designed the fine-tuning and evaluation comparisons, selected the submission model, and implemented front end Three.js. I used OpenAI Codex for syntax help, refactoring scripts into reusable functions, parsing metadata, automating downloads, and working through implementation bugs. [Attribution](ATTRIBUTION.md) documents the AI-assisted code and external sources.
