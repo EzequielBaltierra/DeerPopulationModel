@@ -1,4 +1,4 @@
-# Station timeline and model handoff
+# Station timeline and model data contract
 
 The v1 [JSON fixtures](v1/) are generated from the release checkpoint's saved evaluation and real LILA/USGS captures. The local server loads the three station fixtures and scores uploads from the saved checkpoint. The frontend imports the evaluation fixture at build time.
 

@@ -147,20 +147,11 @@ The benchmark used the validation-selected center crop and release checkpoint on
 
 [Latency summary](evidence/cpu_latency_2028/latency_summary.csv) · [Individual requests](evidence/cpu_latency_2028/latency_samples.csv) · [Benchmark configuration](evidence/cpu_latency_2028/run_config.json)
 
-## Current tuning status and next comparison
+## Sequence model tuning
 
-The active model is the **frozen MobileNetV3-Small encoder with a sequence-trained binary classifier head**. It scores up to three frames and trains with a maximum-logit binary cross-entropy loss. It is the current lead because it scored best among the tested Massachusetts methods and had the highest Vermont F1. The first-frame models remain historical baselines; the current work is not a new architecture search.
+The training workflow caches spatial features before MobileNetV3-Small’s final block and passes each burst’s validity mask to `PreFinalSequenceHead`. A check on real data verified finite loss, gradients reaching the final block and head, and unchanged scores when padded frames were altered. The frozen-head learning-rate sweep starts from a shared, freshly initialized classifier head.
 
-The laptop copy loads the cached spatial features before MobileNetV3-Small's final feature block and passes their per-sequence validity mask through `PreFinalSequenceHead`. A small real-data check passed: finite loss, gradients to the final block and head, and no score change when padded frames were altered. A clean three-run learning-rate sweep for the frozen sequence head is now complete. The new runs start from a shared fresh classifier-head initialization; they do not continue training the historical checkpoint.
-
-The next sweep is planned as five validation runs using seed 2028 and the same station split:
-
-1. Compare the three fresh frozen-head learning-rate runs on Massachusetts validation.
-2. The matched frozen-head control and final-block fine-tune are complete. The frozen head detected more deer on Massachusetts validation within the 20-false-alarm limit.
-
-For each run, retain the validation history and selected checkpoint. Report best deer F1, best accuracy across cutoffs, best accuracy with no more than 20 false positives, and their thresholds. Use validation only for model and cutoff selection. The Massachusetts test set has already been used for earlier comparisons; Vermont remains an external-site evaluation and must not be used to tune these runs. The runner still needs checkpoint-saving and matched-comparison changes before the sweep is ready.
-
-The earlier threshold diagnostic that detected 57 of 88 validation deer sequences at 22 false positives is a recall-versus-false-alarm reference point, not the selection rule for these training runs.
+The comparisons below report validation deer F1 and accuracy, including the accuracy attainable with no more than 20 false alarms. Massachusetts validation guided model and threshold selection. The Massachusetts test set was reused during development. The separate Vermont set provides external evaluation.
 
 ### Fresh frozen-head learning-rate comparison
 

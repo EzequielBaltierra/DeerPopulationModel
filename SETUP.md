@@ -96,4 +96,4 @@ npm run build --prefix web
 
 Open the local address printed by the server. Upload one to three frames or choose a recorded example after downloading the model images. The viewer uses `models/submission/checkpoint.pt` and its matching test results. After changing the published model, regenerate those web fixtures with `python -m src.export_web_demo`. See [web/README.md](web/README.md) for controls and terrain assets.
 
-The [station and evaluation handoff](docs/web-contract/README.md) contains the draft web API contract and real fixtures for the three-station demo.
+The [station and evaluation data contract](docs/web-contract/README.md) documents the web API and the three-station demo fixtures.
