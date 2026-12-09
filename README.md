@@ -23,7 +23,7 @@ Open the local address printed by the server. See [SETUP.md](SETUP.md) for the d
 ## Video Links
 
 - [Product demo](https://drive.google.com/file/d/1_Bvg9Z_59ucL2obAXTasM9E71GojlmN9/view)
-- [Demo and technical walkthrough recordings](https://drive.google.com/drive/folders/1kiR6XmfhWS22EWtGdLqUbUU0yo3ltNMv?usp=sharing)
+- [Technical walkthrough (Drive folder)](https://drive.google.com/drive/folders/1kiR6XmfhWS22EWtGdLqUbUU0yo3ltNMv?usp=sharing)
 
 ## Evaluation
 
