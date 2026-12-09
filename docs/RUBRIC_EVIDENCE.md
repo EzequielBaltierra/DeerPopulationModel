@@ -4,7 +4,7 @@ The handout allows up to 15 Machine Learning selections, caps that category at 7
 
 ## Verified GitHub evidence
 
-The public `gh-pages` branch at `db6da26` contains the compiled viewer, recorded predictions from the selected final-block checkpoint, station timelines, evaluation statistics, and credits. The course source, trained checkpoint, executed notebook, ML evidence, and revised scripts are published on [GitHub main at `40ca026`](https://github.com/EzequielBaltierra/DeerPopulationModel/tree/40ca026334d27bb59d3bfc05eefe85843c66ec03). The citations below are paths in the course repository.
+The public `gh-pages` branch at `db6da26` contains the compiled viewer, recorded predictions from the selected final-block checkpoint, station timelines, evaluation statistics, and credits. The course source, trained checkpoint, executed notebook, ML evidence, and revised scripts are published on [GitHub main](https://github.com/EzequielBaltierra/DeerPopulationModel/tree/main). The citations below are paths in the course repository.
 
 | Public functionality | Verified GitHub citation |
 | --- | --- |
