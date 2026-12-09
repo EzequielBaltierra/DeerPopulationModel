@@ -1,0 +1,6 @@
+Wendell Cam static demo. Model decisions are saved predictions.
+Camera-trap images: LILA AMMonitor and the Massachusetts Wildlife Monitoring Project. https://doi.org/10.5066/P13UNTFB
+Trail Cam: ionizedgames, Creative Commons Attribution 4.0, rescaled and reoriented. https://sketchfab.com/3d-models/trail-cam-a2e59d4bfbe0421682bebc4215b28b06 | https://creativecommons.org/licenses/by/4.0/
+Terrain: USGS 3DEP; land cover: MassGIS; hydrography: MassDEP.
+Project: https://github.com/EzequielBaltierra/DeerPopulationModel
+
