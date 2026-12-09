@@ -4,7 +4,7 @@ This ECE 386 / CS 372 final project extends LILA's AMMonitor collection with a P
 
 ## What it Does
 
-The Python pipeline joins LILA AMMonitor captures to USGS Massachusetts station and equipment records, splits the data by station, and trains a deer-presence classifier on up to three frames per burst. The Three.js viewer places three illustrative pins on Wendell terrain and links them to real recorded timelines. It also shows the release model's evaluation and runs local inference on recorded or uploaded bursts to demonstrate model capability for those with trail cameras or remote monitoring deer populations. 
+The Python pipeline joins LILA AMMonitor captures to USGS Massachusetts station and equipment records, splits the data by station, and trains a deer-presence classifier on up to three frames per burst. The Three.js viewer places three illustrative pins on Wendell terrain and links them to real recorded timelines. It also shows the release model's evaluation and runs local inference on recorded or uploaded bursts to demonstrate model capability for those with trail cameras or remote monitoring deer populations.
 
 ## Quick Start
 
@@ -22,7 +22,8 @@ Open the local address printed by the server. See [SETUP.md](SETUP.md) for the d
 
 ## Video Links
 
-[Demo and technical walkthrough recordings](https://drive.google.com/drive/folders/1kiR6XmfhWS22EWtGdLqUbUU0yo3ltNMv?usp=sharing)
+- [Product demo](https://drive.google.com/file/d/1_Bvg9Z_59ucL2obAXTasM9E71GojlmN9/view)
+- [Demo and technical walkthrough recordings](https://drive.google.com/drive/folders/1kiR6XmfhWS22EWtGdLqUbUU0yo3ltNMv?usp=sharing)
 
 ## Evaluation
 
