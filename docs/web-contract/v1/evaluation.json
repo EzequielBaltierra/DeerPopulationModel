@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "id": "ma-deer-af52cf853ed7",
+    "checkpointSha256": "af52cf853ed748decac7a7d3af125930af7567d6f8cf734978a701b322194281",
+    "encoder": "MobileNetV3-Small",
+    "pretrainedWeights": "IMAGENET1K_V1",
+    "trainingMethod": "Matched final-block fine-tune",
+    "target": "White-tailed deer present anywhere in the sequence",
+    "aggregation": "max",
+    "maxFrames": 3,
+    "threshold": 0.8,
+    "seed": 2028,
+    "learningRate": 0.01,
+    "selectedEpoch": 2
+  },
+  "training": {
+    "sequences": 2392,
+    "frames": 4921
+  },
+  "validation": {
+    "sequences": 746,
+    "f1": 0.6797385620915033,
+    "precision": 0.8,
+    "recall": 0.5909090909090909
+  },
+  "test": {
+    "region": "Massachusetts",
+    "sequences": 899,
+    "stations": 11,
+    "usedDuringDevelopment": true,
+    "metricsByMethod": {
+      "train_majority": {
+        "tp": 91,
+        "fp": 808,
+        "fn": 0,
+        "tn": 0,
+        "threshold": 0.5,
+        "precision": 0.10122358175750834,
+        "recall": 1.0,
+        "f1": 0.18383838383838383,
+        "accuracy": 0.10122358175750834
+      },
+      "release": {
+        "tp": 59,
+        "fp": 19,
+        "fn": 32,
+        "tn": 789,
+        "threshold": 0.8,
+        "precision": 0.7564102564102564,
+        "recall": 0.6483516483516484,
+        "f1": 0.6982248520710059,
+        "accuracy": 0.9432703003337041
+      }
+    }
+  },
+  "vermont": {
+    "sequences": 897,
+    "tp": 62,
+    "fp": 43,
+    "fn": 76,
+    "tn": 716,
+    "threshold": 0.8,
+    "f1": 0.5102880658436214,
+    "average_precision": 0.577069103717804
+  },
+  "comparisons": {
+    "historicalMassachusettsTest": {
+      "sequences": 899,
+      "metricsByMethod": {
+        "majority": {
+          "tp": 91,
+          "fp": 808,
+          "fn": 0,
+          "tn": 0,
+          "threshold": 0.5,
+          "precision": 0.10122358175750834,
+          "recall": 1.0,
+          "f1": 0.18383838383838383,
+          "accuracy": 0.10122358175750834
+        },
+        "frozen_first": {
+          "tp": 29,
+          "fp": 35,
+          "fn": 62,
+          "tn": 773,
+          "threshold": 0.75,
+          "precision": 0.453125,
+          "recall": 0.31868131868131866,
+          "f1": 0.3741935483870968,
+          "accuracy": 0.8921023359288098
+        },
+        "fine_tuned_first": {
+          "tp": 30,
+          "fp": 41,
+          "fn": 61,
+          "tn": 767,
+          "threshold": 0.75,
+          "precision": 0.4225352112676056,
+          "recall": 0.32967032967032966,
+          "f1": 0.37037037037037035,
+          "accuracy": 0.8865406006674083
+        },
+        "frozen_max_frames": {
+          "tp": 59,
+          "fp": 32,
+          "fn": 32,
+          "tn": 776,
+          "threshold": 0.8,
+          "precision": 0.6483516483516484,
+          "recall": 0.6483516483516484,
+          "f1": 0.6483516483516484,
+          "accuracy": 0.92880978865406
+        },
+        "fine_tuned_max_frames": {
+          "tp": 61,
+          "fp": 34,
+          "fn": 30,
+          "tn": 774,
+          "threshold": 0.8,
+          "precision": 0.6421052631578947,
+          "recall": 0.6703296703296703,
+          "f1": 0.6559139784946236,
+          "accuracy": 0.92880978865406
+        },
+        "sequence_trained_max_frames": {
+          "tp": 62,
+          "fp": 29,
+          "fn": 29,
+          "tn": 779,
+          "threshold": 0.75,
+          "precision": 0.6813186813186813,
+          "recall": 0.6813186813186813,
+          "f1": 0.6813186813186813,
+          "accuracy": 0.9354838709677419
+        }
+      }
+    },
+    "historicalVermontTest": {
+      "region": "Green Mountain National Forest, Vermont",
+      "sequences": 897,
+      "metricsByMethod": {
+        "majority": {
+          "tp": 138,
+          "fp": 759,
+          "fn": 0,
+          "tn": 0,
+          "threshold": 0.5,
+          "precision": 0.15384615384615385,
+          "recall": 1.0,
+          "f1": 0.26666666666666666,
+          "accuracy": 0.15384615384615385
+        },
+        "frozen_first": {
+          "tp": 52,
+          "fp": 62,
+          "fn": 86,
+          "tn": 697,
+          "threshold": 0.75,
+          "precision": 0.45614035087719296,
+          "recall": 0.37681159420289856,
+          "f1": 0.4126984126984127,
+          "accuracy": 0.835005574136009
+        },
+        "fine_tuned_first": {
+          "tp": 56,
+          "fp": 71,
+          "fn": 82,
+          "tn": 688,
+          "threshold": 0.75,
+          "precision": 0.4409448818897638,
+          "recall": 0.4057971014492754,
+          "f1": 0.4226415094339623,
+          "accuracy": 0.8294314381270903
+        },
+        "frozen_max_frames": {
+          "tp": 70,
+          "fp": 71,
+          "fn": 68,
+          "tn": 688,
+          "threshold": 0.8,
+          "precision": 0.49645390070921985,
+          "recall": 0.5072463768115942,
+          "f1": 0.5017921146953405,
+          "accuracy": 0.8450390189520625
+        },
+        "fine_tuned_max_frames": {
+          "tp": 72,
+          "fp": 87,
+          "fn": 66,
+          "tn": 672,
+          "threshold": 0.8,
+          "precision": 0.4528301886792453,
+          "recall": 0.5217391304347826,
+          "f1": 0.48484848484848486,
+          "accuracy": 0.8294314381270903
+        },
+        "sequence_trained_max_frames": {
+          "tp": 75,
+          "fp": 68,
+          "fn": 63,
+          "tn": 691,
+          "threshold": 0.75,
+          "precision": 0.5244755244755245,
+          "recall": 0.5434782608695652,
+          "f1": 0.5338078291814946,
+          "accuracy": 0.8539576365663322
+        }
+      },
+      "appliesToRelease": false
+    },
+    "massachusettsValidation": {
+      "learningRates": [
+        {
+          "run": "frozen_sequence_lr_0p001",
+          "f1": 0.6666666666666666,
+          "epoch": 24,
+          "threshold": 0.7,
+          "learningRate": 0.001
+        },
+        {
+          "run": "frozen_sequence_lr_0p003",
+          "f1": 0.6829268292682927,
+          "epoch": 23,
+          "threshold": 0.75,
+          "learningRate": 0.003
+        },
+        {
+          "run": "frozen_sequence_lr_0p010",
+          "f1": 0.6832298136645962,
+          "epoch": 6,
+          "threshold": 0.8,
+          "learningRate": 0.01
+        }
+      ],
+      "classBalance": [
+        {
+          "run": "balanced",
+          "f1": 0.6753246753246753,
+          "epoch": 6,
+          "threshold": 0.65,
+          "learningRate": 0.01
+        },
+        {
+          "run": "inventory_mix",
+          "f1": 0.631578947368421,
+          "epoch": 10,
+          "threshold": 0.4,
+          "learningRate": 0.01
+        }
+      ],
+      "crop": [
+        {
+          "run": "frozen_sequence_lr_0p010",
+          "f1": 0.6832298136645962,
+          "epoch": 6,
+          "threshold": 0.8,
+          "learningRate": 0.01
+        },
+        {
+          "run": "trim_and_pad_v1",
+          "f1": 0.5815602836879432,
+          "epoch": 9,
+          "threshold": 0.85,
+          "learningRate": 0.01
+        }
+      ],
+      "finalBlock": [
+        {
+          "run": "frozen_head_control",
+          "f1": 0.6832298136645962,
+          "epoch": 6,
+          "threshold": 0.8,
+          "learningRate": 0.01
+        },
+        {
+          "run": "final_block_fine_tuned",
+          "f1": 0.6797385620915033,
+          "epoch": 2,
+          "threshold": 0.8,
+          "learningRate": 0.01
+        }
+      ]
+    }
+  }
+}

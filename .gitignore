@@ -1,0 +1,16 @@
+/.venv/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+.ipynb_checkpoints/
+/data/raw/
+/data/cache/
+/web/node_modules/
+/web/dist/
+/web/src/intro-assets/
+/web/public/models/deer.glb
+/web/terrain/wendell-forest-dem-0.5m.tif
+*.partial
+.DS_Store
+Thumbs.db
+/.local-archive/

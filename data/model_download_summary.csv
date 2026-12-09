@@ -1,0 +1,4 @@
+split,requested_images,verified_images,requested_sequences,complete_sequences,sequences_with_first_frame,complete_deer_sequences,complete_other_animal_sequences,complete_empty_sequences,verified_bytes
+test,1932,1931,900,899,899,91,81,727,3985619137
+train,4937,4926,2400,2392,2394,1198,600,594,8892070800
+validation,1691,1684,750,746,747,88,72,586,3026442103

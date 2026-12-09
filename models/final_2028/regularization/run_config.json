@@ -1,0 +1,13 @@
+{
+  "inputs_sha256": {
+    "model_images": "3b010a8b6dcdbbe8f6937fdc9a49256567e78ac4c2d7081ad9d528ac111c134d",
+    "verified_frames": "a649e9660fa0e011577facabb2ee3463910b1ac5e8443bb62cdb36fb971c1b14",
+    "station_split": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331"
+  },
+  "seed": 2028,
+  "batch_size": 32,
+  "epochs": 25,
+  "learning_rate": 0.01,
+  "weight_decay": 0.0,
+  "comparison": "Massachusetts validation only; selected release evaluated separately"
+}

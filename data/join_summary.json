@@ -1,0 +1,15 @@
+{
+  "image_records": 143321,
+  "match_status_counts": {
+    "matched": 143321
+  },
+  "lila_locations": 74,
+  "matched_usgs_stations": 74,
+  "locations_with_multiple_stations": 0,
+  "stations_with_multiple_lila_locations": 0,
+  "equipment_used_at_multiple_locations": 23,
+  "matched_stations_without_location_type": [
+    "MA0437"
+  ],
+  "matched_images_without_location_type": 561
+}

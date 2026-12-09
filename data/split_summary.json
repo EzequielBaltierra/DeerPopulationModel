@@ -1,0 +1,46 @@
+{
+  "seed": 2028,
+  "candidates": 1500,
+  "candidate": 910,
+  "coverage_error": 0.0058785262101286265,
+  "eligible": 1500,
+  "matched_working_reference": true,
+  "historical_pilot_stations": [
+    "0435b",
+    "MA0391",
+    "MA0393"
+  ],
+  "stations_without_labeled_multi_frame": [
+    "VTDOME01",
+    "VTDOME02"
+  ],
+  "coverage": {
+    "train": {
+      "stations": 52,
+      "single_frame_deer_sequences": 740,
+      "single_frame_other_animal_sequences": 1742,
+      "single_frame_empty_sequences": 15162,
+      "multi_frame_deer_sequences": 2760,
+      "multi_frame_other_animal_sequences": 2092,
+      "multi_frame_empty_sequences": 16815
+    },
+    "validation": {
+      "stations": 11,
+      "single_frame_deer_sequences": 140,
+      "single_frame_other_animal_sequences": 313,
+      "single_frame_empty_sequences": 3096,
+      "multi_frame_deer_sequences": 568,
+      "multi_frame_other_animal_sequences": 424,
+      "multi_frame_empty_sequences": 3221
+    },
+    "test": {
+      "stations": 11,
+      "single_frame_deer_sequences": 206,
+      "single_frame_other_animal_sequences": 400,
+      "single_frame_empty_sequences": 3126,
+      "multi_frame_deer_sequences": 578,
+      "multi_frame_other_animal_sequences": 468,
+      "multi_frame_empty_sequences": 4670
+    }
+  }
+}

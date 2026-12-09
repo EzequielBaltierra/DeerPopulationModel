@@ -1,0 +1,12 @@
+{
+  "seed": 2028,
+  "ranking": "Descending Vermont average precision using max burst aggregation",
+  "cutoffs": "F1 and F2 selected independently on the same 1250 Massachusetts validation bursts",
+  "ma_manifest_sha256": "8d50e1bafde4f0623421f774b791f1a1a909240dab9fcd387ce8b086bc03fa8b",
+  "vt_manifest_sha256": "4b4898fd4cdc5a19571b35fa3c266d31feaabb7d301f42b950cf495ca07ed61b",
+  "checks": {
+    "ma_common": 899,
+    "ma_expanded": 1500,
+    "vermont": 897
+  }
+}

@@ -1,0 +1,4 @@
+split,stations,sequences,original_sequences,added_sequences,deer,other_animal,empty,multi_frame_sequences,images
+train,50,2400,600,1800,1200,600,600,1559,4937
+validation,11,750,150,600,89,72,589,750,1691
+test,11,900,300,600,91,81,728,900,1932

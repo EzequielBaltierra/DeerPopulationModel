@@ -1,0 +1,2295 @@
+{
+  "schemaVersion": 1,
+  "station": "MA0414",
+  "modelId": "ma-deer-af52cf853ed7",
+  "split": "test",
+  "history": [
+    {
+      "id": "ma0414-002",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00010",
+      "capturedAt": "2022-07-02 23:18:51",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-002/preview/0",
+        "./api/examples/ma0414-002/preview/1",
+        "./api/examples/ma0414-002/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "gray fox"
+      ],
+      "score": 0.9808406233787537,
+      "scores": [
+        0.9808406233787537,
+        0.4553271234035492,
+        0.3161844313144684
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-003",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00016",
+      "capturedAt": "2022-07-06 21:44:56",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        2,
+        5
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-003/preview/0",
+        "./api/examples/ma0414-003/preview/1",
+        "./api/examples/ma0414-003/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "raccoon"
+      ],
+      "score": 0.8238569498062134,
+      "scores": [
+        0.8238569498062134,
+        0.2848183214664459,
+        0.4855107367038727
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-004",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00018",
+      "capturedAt": "2022-07-07 08:20:32",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        5,
+        10
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-004/preview/0",
+        "./api/examples/ma0414-004/preview/1",
+        "./api/examples/ma0414-004/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "black bear"
+      ],
+      "score": 0.016587989404797554,
+      "scores": [
+        0.0020082443952560425,
+        0.0025253670755773783,
+        0.016587989404797554
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-005",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00037",
+      "capturedAt": "2022-07-22 03:37:09",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        4,
+        9
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-005/preview/0",
+        "./api/examples/ma0414-005/preview/1",
+        "./api/examples/ma0414-005/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "gray fox"
+      ],
+      "score": 0.6267741322517395,
+      "scores": [
+        0.07642117887735367,
+        0.44105005264282227,
+        0.6267741322517395
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-006",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00045",
+      "capturedAt": "2022-07-29 00:41:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-006/preview/0",
+        "./api/examples/ma0414-006/preview/1"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "gray fox"
+      ],
+      "score": 0.38274720311164856,
+      "scores": [
+        0.38274720311164856,
+        0.37941795587539673
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-007",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00057",
+      "capturedAt": "2022-08-20 03:41:38",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-007/preview/0",
+        "./api/examples/ma0414-007/preview/1",
+        "./api/examples/ma0414-007/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "raccoon"
+      ],
+      "score": 0.8213461637496948,
+      "scores": [
+        0.6641619205474854,
+        0.8213461637496948,
+        0.41180068254470825
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-008",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00068",
+      "capturedAt": "2022-09-08 13:17:55",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-008/preview/0",
+        "./api/examples/ma0414-008/preview/1",
+        "./api/examples/ma0414-008/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "american robin"
+      ],
+      "score": 0.04750445485115051,
+      "scores": [
+        0.03113795816898346,
+        0.04750445485115051,
+        0.04080156981945038
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-009",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00074",
+      "capturedAt": "2022-09-18 06:13:50",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-009/preview/0",
+        "./api/examples/ma0414-009/preview/1",
+        "./api/examples/ma0414-009/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "gray fox"
+      ],
+      "score": 0.8280678987503052,
+      "scores": [
+        0.6701951026916504,
+        0.18064650893211365,
+        0.8280678987503052
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-010",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00085",
+      "capturedAt": "2022-09-24 16:02:39",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-010/preview/0",
+        "./api/examples/ma0414-010/preview/1",
+        "./api/examples/ma0414-010/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "fisher"
+      ],
+      "score": 0.08779098093509674,
+      "scores": [
+        0.009754437021911144,
+        0.015229787677526474,
+        0.08779098093509674
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-011",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00119",
+      "capturedAt": "2022-10-16 04:23:47",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-011/preview/0",
+        "./api/examples/ma0414-011/preview/1"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "raccoon"
+      ],
+      "score": 0.7055755853652954,
+      "scores": [
+        0.7055755853652954,
+        0.4846302270889282
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-012",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00127",
+      "capturedAt": "2022-10-20 08:34:41",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        4,
+        8
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-012/preview/0",
+        "./api/examples/ma0414-012/preview/1",
+        "./api/examples/ma0414-012/preview/2"
+      ],
+      "referenceLabel": "deer",
+      "sourceLabels": [
+        "empty",
+        "white-tailed deer"
+      ],
+      "score": 0.9939987659454346,
+      "scores": [
+        0.008753523230552673,
+        0.9939987659454346,
+        0.008010311052203178
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-013",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00136",
+      "capturedAt": "2022-11-04 19:16:37",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        3
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-013/preview/0",
+        "./api/examples/ma0414-013/preview/1",
+        "./api/examples/ma0414-013/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "raccoon"
+      ],
+      "score": 0.9662160873413086,
+      "scores": [
+        0.9662160873413086,
+        0.895209014415741,
+        0.17719769477844238
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-014",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00144",
+      "capturedAt": "2022-12-01 01:09:25",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-014/preview/0",
+        "./api/examples/ma0414-014/preview/1"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "raccoon"
+      ],
+      "score": 0.9625127911567688,
+      "scores": [
+        0.9625127911567688,
+        0.8247578740119934
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-015",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00157",
+      "capturedAt": "2022-12-18 21:10:25",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-015/preview/0",
+        "./api/examples/ma0414-015/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.6734055280685425,
+      "scores": [
+        0.3731369376182556,
+        0.6734055280685425
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-016",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00169",
+      "capturedAt": "2022-12-29 21:07:57",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-016/preview/0",
+        "./api/examples/ma0414-016/preview/1"
+      ],
+      "referenceLabel": "deer",
+      "sourceLabels": [
+        "white-tailed deer"
+      ],
+      "score": 0.2517199218273163,
+      "scores": [
+        0.24396443367004395,
+        0.2517199218273163
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-018",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00184",
+      "capturedAt": "2023-03-03 02:26:17",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        3
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-018/preview/0",
+        "./api/examples/ma0414-018/preview/1",
+        "./api/examples/ma0414-018/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "red fox"
+      ],
+      "score": 0.26168450713157654,
+      "scores": [
+        0.26168450713157654,
+        0.12512004375457764,
+        0.21766628324985504
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-019",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00191",
+      "capturedAt": "2023-04-08 19:47:08",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        2,
+        4
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-019/preview/0",
+        "./api/examples/ma0414-019/preview/1",
+        "./api/examples/ma0414-019/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "raccoon"
+      ],
+      "score": 0.3655516803264618,
+      "scores": [
+        0.08952725678682327,
+        0.1948608011007309,
+        0.3655516803264618
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-020",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00196",
+      "capturedAt": "2023-04-11 23:21:19",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-020/preview/0",
+        "./api/examples/ma0414-020/preview/1",
+        "./api/examples/ma0414-020/preview/2"
+      ],
+      "referenceLabel": "other_animal",
+      "sourceLabels": [
+        "porcupine"
+      ],
+      "score": 0.2781201899051666,
+      "scores": [
+        0.12064598500728607,
+        0.028621045872569084,
+        0.2781201899051666
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-021",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00290",
+      "capturedAt": "2023-06-07 10:47:27",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-021/preview/0",
+        "./api/examples/ma0414-021/preview/1",
+        "./api/examples/ma0414-021/preview/2"
+      ],
+      "referenceLabel": "deer",
+      "sourceLabels": [
+        "white-tailed deer"
+      ],
+      "score": 0.23996587097644806,
+      "scores": [
+        0.23077787458896637,
+        0.23996587097644806,
+        0.2041502296924591
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-022",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00417",
+      "capturedAt": "2023-08-06 06:49:09",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        3
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-022/preview/0",
+        "./api/examples/ma0414-022/preview/1",
+        "./api/examples/ma0414-022/preview/2"
+      ],
+      "referenceLabel": "deer",
+      "sourceLabels": [
+        "white-tailed deer"
+      ],
+      "score": 0.49770042300224304,
+      "scores": [
+        0.49770042300224304,
+        0.4858740568161011,
+        0.4844380021095276
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-023",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00432",
+      "capturedAt": "2023-08-13 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-023/preview/0",
+        "./api/examples/ma0414-023/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.4170096516609192,
+      "scores": [
+        0.4170096516609192,
+        0.3980191946029663
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-024",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00451",
+      "capturedAt": "2023-08-21 12:31:20",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-024/preview/0",
+        "./api/examples/ma0414-024/preview/1"
+      ],
+      "referenceLabel": "deer",
+      "sourceLabels": [
+        "white-tailed deer"
+      ],
+      "score": 0.9999438524246216,
+      "scores": [
+        0.9999438524246216,
+        0.9998668432235718
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-025",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00469",
+      "capturedAt": "2023-08-29 04:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-025/preview/0",
+        "./api/examples/ma0414-025/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.6096847057342529,
+      "scores": [
+        0.5594378113746643,
+        0.6096847057342529
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-026",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00472",
+      "capturedAt": "2023-08-30 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-026/preview/0",
+        "./api/examples/ma0414-026/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.1958257257938385,
+      "scores": [
+        0.1958257257938385,
+        0.1909492015838623
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-027",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00489",
+      "capturedAt": "2023-09-07 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-027/preview/0",
+        "./api/examples/ma0414-027/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.2795262932777405,
+      "scores": [
+        0.2522987127304077,
+        0.2795262932777405
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-028",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00490",
+      "capturedAt": "2023-09-08 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-028/preview/0",
+        "./api/examples/ma0414-028/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.7758864164352417,
+      "scores": [
+        0.7758864164352417,
+        0.7442991137504578
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-029",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00498",
+      "capturedAt": "2023-09-11 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-029/preview/0",
+        "./api/examples/ma0414-029/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.3398670256137848,
+      "scores": [
+        0.3398670256137848,
+        0.3368547260761261
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-030",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00504",
+      "capturedAt": "2023-09-14 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-030/preview/0",
+        "./api/examples/ma0414-030/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.2071441262960434,
+      "scores": [
+        0.2071441262960434,
+        0.16763022541999817
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-031",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00506",
+      "capturedAt": "2023-09-15 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-031/preview/0",
+        "./api/examples/ma0414-031/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.21787460148334503,
+      "scores": [
+        0.21603776514530182,
+        0.21787460148334503
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-032",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00514",
+      "capturedAt": "2023-09-18 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-032/preview/0",
+        "./api/examples/ma0414-032/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.3906862735748291,
+      "scores": [
+        0.3696852922439575,
+        0.3906862735748291
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-033",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00523",
+      "capturedAt": "2023-09-23 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-033/preview/0",
+        "./api/examples/ma0414-033/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5873004794120789,
+      "scores": [
+        0.5873004794120789,
+        0.5856504440307617
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-034",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00525",
+      "capturedAt": "2023-09-24 04:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-034/preview/0",
+        "./api/examples/ma0414-034/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.4540378451347351,
+      "scores": [
+        0.4540378451347351,
+        0.4329015910625458
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-035",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00538",
+      "capturedAt": "2023-09-30 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-035/preview/0",
+        "./api/examples/ma0414-035/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.6382759809494019,
+      "scores": [
+        0.6382759809494019,
+        0.504031777381897
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-036",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00548",
+      "capturedAt": "2023-10-05 02:14:32",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-036/preview/0",
+        "./api/examples/ma0414-036/preview/1",
+        "./api/examples/ma0414-036/preview/2"
+      ],
+      "referenceLabel": "deer",
+      "sourceLabels": [
+        "white-tailed deer"
+      ],
+      "score": 0.9805508852005005,
+      "scores": [
+        0.9805508852005005,
+        0.9649145603179932,
+        0.9785036444664001
+      ],
+      "threshold": 0.8,
+      "detected": true
+    },
+    {
+      "id": "ma0414-037",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00549",
+      "capturedAt": "2023-10-05 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-037/preview/0",
+        "./api/examples/ma0414-037/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.4863763153553009,
+      "scores": [
+        0.4775370657444,
+        0.4863763153553009
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-039",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00560",
+      "capturedAt": "2023-10-09 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-039/preview/0",
+        "./api/examples/ma0414-039/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.22656874358654022,
+      "scores": [
+        0.09667927026748657,
+        0.22656874358654022
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-041",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00572",
+      "capturedAt": "2023-10-14 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-041/preview/0",
+        "./api/examples/ma0414-041/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5127111673355103,
+      "scores": [
+        0.5127111673355103,
+        0.5044543147087097
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-042",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00574",
+      "capturedAt": "2023-10-15 04:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-042/preview/0",
+        "./api/examples/ma0414-042/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5259736776351929,
+      "scores": [
+        0.5259736776351929,
+        0.4854883849620819
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-043",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00576",
+      "capturedAt": "2023-10-16 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-043/preview/0",
+        "./api/examples/ma0414-043/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5185350775718689,
+      "scores": [
+        0.5156403183937073,
+        0.5185350775718689
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-044",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00586",
+      "capturedAt": "2023-10-19 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-044/preview/0",
+        "./api/examples/ma0414-044/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.1907629519701004,
+      "scores": [
+        0.07646110653877258,
+        0.1907629519701004
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-046",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00619",
+      "capturedAt": "2023-11-02 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-046/preview/0",
+        "./api/examples/ma0414-046/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.09556393325328827,
+      "scores": [
+        0.09556393325328827,
+        0.06360013037919998
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-047",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00621",
+      "capturedAt": "2023-11-03 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-047/preview/0",
+        "./api/examples/ma0414-047/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.010223080404102802,
+      "scores": [
+        0.010223080404102802,
+        0.0094651123508811
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-048",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00639",
+      "capturedAt": "2023-11-12 14:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-048/preview/0",
+        "./api/examples/ma0414-048/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.015432512387633324,
+      "scores": [
+        0.015432512387633324,
+        0.006663680076599121
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-049",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00645",
+      "capturedAt": "2023-11-15 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-049/preview/0",
+        "./api/examples/ma0414-049/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5444453358650208,
+      "scores": [
+        0.5444453358650208,
+        0.5154010057449341
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-050",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00647",
+      "capturedAt": "2023-11-16 04:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-050/preview/0",
+        "./api/examples/ma0414-050/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5891420841217041,
+      "scores": [
+        0.5891420841217041,
+        0.5652796626091003
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-051",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00655",
+      "capturedAt": "2023-11-19 04:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-051/preview/0",
+        "./api/examples/ma0414-051/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5893393754959106,
+      "scores": [
+        0.5893393754959106,
+        0.5214027762413025
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-052",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00660",
+      "capturedAt": "2023-11-22 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-052/preview/0",
+        "./api/examples/ma0414-052/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.05895672366023064,
+      "scores": [
+        0.05895672366023064,
+        0.056676868349313736
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-053",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00675",
+      "capturedAt": "2023-12-01 14:00:03",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-053/preview/0",
+        "./api/examples/ma0414-053/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.22770443558692932,
+      "scores": [
+        0.22399146854877472,
+        0.22770443558692932
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-054",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00687",
+      "capturedAt": "2023-12-08 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-054/preview/0",
+        "./api/examples/ma0414-054/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.3124968707561493,
+      "scores": [
+        0.3121642470359802,
+        0.3124968707561493
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-055",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00689",
+      "capturedAt": "2023-12-09 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-055/preview/0",
+        "./api/examples/ma0414-055/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.245786651968956,
+      "scores": [
+        0.245786651968956,
+        0.24520929157733917
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-056",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00691",
+      "capturedAt": "2023-12-10 14:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-056/preview/0",
+        "./api/examples/ma0414-056/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.4741293787956238,
+      "scores": [
+        0.4452114403247833,
+        0.4741293787956238
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-057",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00701",
+      "capturedAt": "2023-12-16 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-057/preview/0",
+        "./api/examples/ma0414-057/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.6477318406105042,
+      "scores": [
+        0.6047022342681885,
+        0.6477318406105042
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-058",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00715",
+      "capturedAt": "2023-12-22 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-058/preview/0",
+        "./api/examples/ma0414-058/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.1691773533821106,
+      "scores": [
+        0.14084699749946594,
+        0.1691773533821106
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-059",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00741",
+      "capturedAt": "2024-01-09 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-059/preview/0",
+        "./api/examples/ma0414-059/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.42929038405418396,
+      "scores": [
+        0.42929038405418396,
+        0.3934914767742157
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-060",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00744",
+      "capturedAt": "2024-01-10 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-060/preview/0",
+        "./api/examples/ma0414-060/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.17845673859119415,
+      "scores": [
+        0.1616862416267395,
+        0.17845673859119415
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-061",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00753",
+      "capturedAt": "2024-01-15 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-061/preview/0",
+        "./api/examples/ma0414-061/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.3813687562942505,
+      "scores": [
+        0.31507790088653564,
+        0.3813687562942505
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-062",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00759",
+      "capturedAt": "2024-01-19 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-062/preview/0",
+        "./api/examples/ma0414-062/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.6667337417602539,
+      "scores": [
+        0.6667337417602539,
+        0.6110869646072388
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-063",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00770",
+      "capturedAt": "2024-01-25 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-063/preview/0",
+        "./api/examples/ma0414-063/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.6975389719009399,
+      "scores": [
+        0.6975389719009399,
+        0.654314398765564
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-064",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00771",
+      "capturedAt": "2024-01-25 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-064/preview/0",
+        "./api/examples/ma0414-064/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.2948417365550995,
+      "scores": [
+        0.2948417365550995,
+        0.2822449803352356
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-065",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00785",
+      "capturedAt": "2024-02-01 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-065/preview/0",
+        "./api/examples/ma0414-065/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.10760460793972015,
+      "scores": [
+        0.10715430229902267,
+        0.10760460793972015
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-066",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00787",
+      "capturedAt": "2024-02-02 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-066/preview/0",
+        "./api/examples/ma0414-066/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.15355874598026276,
+      "scores": [
+        0.09098726511001587,
+        0.15355874598026276
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-067",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00795",
+      "capturedAt": "2024-02-06 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-067/preview/0",
+        "./api/examples/ma0414-067/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.35871997475624084,
+      "scores": [
+        0.33755189180374146,
+        0.35871997475624084
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-068",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00820",
+      "capturedAt": "2024-02-19 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-068/preview/0",
+        "./api/examples/ma0414-068/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.08865360170602798,
+      "scores": [
+        0.05509524419903755,
+        0.08865360170602798
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-069",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00847",
+      "capturedAt": "2024-03-02 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-069/preview/0",
+        "./api/examples/ma0414-069/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.30005064606666565,
+      "scores": [
+        0.30005064606666565,
+        0.27420634031295776
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-070",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00852",
+      "capturedAt": "2024-03-05 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-070/preview/0",
+        "./api/examples/ma0414-070/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.3733982443809509,
+      "scores": [
+        0.3583594858646393,
+        0.3733982443809509
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-071",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00861",
+      "capturedAt": "2024-03-09 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-071/preview/0",
+        "./api/examples/ma0414-071/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.24251002073287964,
+      "scores": [
+        0.24251002073287964,
+        0.22614431381225586
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-072",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00874",
+      "capturedAt": "2024-03-16 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-072/preview/0",
+        "./api/examples/ma0414-072/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.2608344256877899,
+      "scores": [
+        0.2608344256877899,
+        0.16704919934272766
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-073",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00885",
+      "capturedAt": "2024-03-22 04:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-073/preview/0",
+        "./api/examples/ma0414-073/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.5969482660293579,
+      "scores": [
+        0.5969482660293579,
+        0.5696541666984558
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-074",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00903",
+      "capturedAt": "2024-04-01 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-074/preview/0",
+        "./api/examples/ma0414-074/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.1901627480983734,
+      "scores": [
+        0.1671430915594101,
+        0.1901627480983734
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-075",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00906",
+      "capturedAt": "2024-04-02 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-075/preview/0",
+        "./api/examples/ma0414-075/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.1837998777627945,
+      "scores": [
+        0.1837998777627945,
+        0.1613014191389084
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-076",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00917",
+      "capturedAt": "2024-04-07 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-076/preview/0",
+        "./api/examples/ma0414-076/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.06513462960720062,
+      "scores": [
+        0.06513462960720062,
+        0.06151719018816948
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-078",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00924",
+      "capturedAt": "2024-04-11 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-078/preview/0",
+        "./api/examples/ma0414-078/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.6604207754135132,
+      "scores": [
+        0.6164957284927368,
+        0.6604207754135132
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-079",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00926",
+      "capturedAt": "2024-04-12 04:00:01",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-079/preview/0",
+        "./api/examples/ma0414-079/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.44069889187812805,
+      "scores": [
+        0.42277345061302185,
+        0.44069889187812805
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-080",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00937",
+      "capturedAt": "2024-04-17 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-080/preview/0",
+        "./api/examples/ma0414-080/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.16618546843528748,
+      "scores": [
+        0.16618546843528748,
+        0.1573696732521057
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-081",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00943",
+      "capturedAt": "2024-04-20 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-081/preview/0",
+        "./api/examples/ma0414-081/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.1981123685836792,
+      "scores": [
+        0.14013418555259705,
+        0.1981123685836792
+      ],
+      "threshold": 0.8,
+      "detected": false
+    },
+    {
+      "id": "ma0414-082",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00949",
+      "capturedAt": "2024-04-23 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-082/preview/0",
+        "./api/examples/ma0414-082/preview/1"
+      ],
+      "referenceLabel": "empty",
+      "sourceLabels": [
+        "empty"
+      ],
+      "score": 0.02467494085431099,
+      "scores": [
+        0.02467494085431099,
+        0.016556313261389732
+      ],
+      "threshold": 0.8,
+      "detected": false
+    }
+  ],
+  "reserved": [
+    {
+      "id": "ma0414-001",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00009",
+      "capturedAt": "2022-07-02 07:48:39",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        3,
+        6
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-001/preview/0",
+        "./api/examples/ma0414-001/preview/1",
+        "./api/examples/ma0414-001/preview/2"
+      ]
+    },
+    {
+      "id": "ma0414-017",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00182",
+      "capturedAt": "2023-02-24 22:22:31",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0414"
+      ],
+      "previews": [
+        "./api/examples/ma0414-017/preview/0",
+        "./api/examples/ma0414-017/preview/1",
+        "./api/examples/ma0414-017/preview/2"
+      ]
+    },
+    {
+      "id": "ma0414-038",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00557",
+      "capturedAt": "2023-10-08 17:20:42",
+      "frames": 3,
+      "frameIndices": [
+        0,
+        1,
+        2
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-038/preview/0",
+        "./api/examples/ma0414-038/preview/1",
+        "./api/examples/ma0414-038/preview/2"
+      ]
+    },
+    {
+      "id": "ma0414-040",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00562",
+      "capturedAt": "2023-10-10 14:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-040/preview/0",
+        "./api/examples/ma0414-040/preview/1"
+      ]
+    },
+    {
+      "id": "ma0414-045",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00609",
+      "capturedAt": "2023-10-28 23:03:11",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-045/preview/0",
+        "./api/examples/ma0414-045/preview/1"
+      ]
+    },
+    {
+      "id": "ma0414-077",
+      "sequenceId": "massachusetts-wildlife_location_MA0414_sequence_index_00918",
+      "capturedAt": "2024-04-08 04:00:02",
+      "frames": 2,
+      "frameIndices": [
+        0,
+        1
+      ],
+      "equipmentIds": [
+        "0461"
+      ],
+      "previews": [
+        "./api/examples/ma0414-077/preview/0",
+        "./api/examples/ma0414-077/preview/1"
+      ]
+    }
+  ]
+}

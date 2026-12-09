@@ -1,0 +1,75 @@
+lila_location_id,image_records,matched_records,usgs_station_ids,station_count,station_shared,usgs_location_types,usgs_equipment_ids,equipment_count
+massachusetts-wildlife_0435b,425,425,0435b,1,False,monitoring_station,0435,1
+massachusetts-wildlife_MA0391,1345,1345,MA0391,1,False,monitoring_station,0391 | 0410 | 0452,3
+massachusetts-wildlife_MA0392,2086,2086,MA0392,1,False,monitoring_station,0392 | 0414 | 0478,3
+massachusetts-wildlife_MA0393,1262,1262,MA0393,1,False,monitoring_station,0393 | 0412 | 0423,3
+massachusetts-wildlife_MA0394,1633,1633,MA0394,1,False,monitoring_station,0394,1
+massachusetts-wildlife_MA0395,2569,2569,MA0395,1,False,monitoring_station,0395 | 0408,2
+massachusetts-wildlife_MA0396,1950,1950,MA0396,1,False,monitoring_station,0396,1
+massachusetts-wildlife_MA0396b,2534,2534,MA0396b,1,False,monitoring_station,0396,1
+massachusetts-wildlife_MA0397,3104,3104,MA0397,1,False,monitoring_station,0397,1
+massachusetts-wildlife_MA0398,873,873,MA0398,1,False,monitoring_station,0398,1
+massachusetts-wildlife_MA0398b,2244,2244,MA0398b,1,False,monitoring_station,0398,1
+massachusetts-wildlife_MA0399,2582,2582,MA0399,1,False,monitoring_station,0399 | 0443,2
+massachusetts-wildlife_MA0400,1081,1081,MA0400,1,False,monitoring_station,0400,1
+massachusetts-wildlife_MA0400b,2543,2543,MA0400b,1,False,monitoring_station,0400,1
+massachusetts-wildlife_MA0401,1264,1264,MA0401,1,False,monitoring_station,0401,1
+massachusetts-wildlife_MA0401b,2548,2548,MA0401b,1,False,monitoring_station,0401,1
+massachusetts-wildlife_MA0402,3724,3724,MA0402,1,False,monitoring_station,0402,1
+massachusetts-wildlife_MA0403,188,188,MA0403,1,False,monitoring_station,0403,1
+massachusetts-wildlife_MA0403b,2972,2972,MA0403b,1,False,monitoring_station,0403,1
+massachusetts-wildlife_MA0404,2873,2873,MA0404,1,False,monitoring_station,0404 | 0453 | 0474,3
+massachusetts-wildlife_MA0405,2169,2169,MA0405,1,False,monitoring_station,0405 | 0471,2
+massachusetts-wildlife_MA0406,819,819,MA0406,1,False,monitoring_station,0406 | 0464,2
+massachusetts-wildlife_MA0407,1173,1173,MA0407,1,False,monitoring_station,0407,1
+massachusetts-wildlife_MA0407b,1520,1520,MA0407b,1,False,monitoring_station,0407 | 0468,2
+massachusetts-wildlife_MA0408,274,274,MA0408,1,False,monitoring_station,0408,1
+massachusetts-wildlife_MA0408b,1151,1151,MA0408b,1,False,monitoring_station,0408 | 0466 | 0477,3
+massachusetts-wildlife_MA0409,4665,4665,MA0409,1,False,monitoring_station,0409 | 0469,2
+massachusetts-wildlife_MA0410,1509,1509,MA0410,1,False,monitoring_station,0410,1
+massachusetts-wildlife_MA0410b,1855,1855,MA0410b,1,False,monitoring_station,0410 | 0467,2
+massachusetts-wildlife_MA0411,1674,1674,MA0411,1,False,monitoring_station,0411,1
+massachusetts-wildlife_MA0412,2850,2850,MA0412,1,False,monitoring_station,0412 | 0462,2
+massachusetts-wildlife_MA0413,869,869,MA0413,1,False,monitoring_station,0413 | 0427,2
+massachusetts-wildlife_MA0414,2531,2531,MA0414,1,False,monitoring_station,0414 | 0461,2
+massachusetts-wildlife_MA0415,2012,2012,MA0415,1,False,monitoring_station,0415 | 0463,2
+massachusetts-wildlife_MA0416,1428,1428,MA0416,1,False,monitoring_station,0416 | 0460,2
+massachusetts-wildlife_MA0417,1221,1221,MA0417,1,False,monitoring_station,0417,1
+massachusetts-wildlife_MA0417b,870,870,MA0417b,1,False,monitoring_station,0417 | 0447,2
+massachusetts-wildlife_MA0418,1722,1722,MA0418,1,False,monitoring_station,0392 | 0418,2
+massachusetts-wildlife_MA0419,3251,3251,MA0419,1,False,monitoring_station,0395 | 0419,2
+massachusetts-wildlife_MA0420,107,107,MA0420,1,False,monitoring_station,0420,1
+massachusetts-wildlife_MA0420b,1479,1479,MA0420b,1,False,monitoring_station,0420 | 0472,2
+massachusetts-wildlife_MA0421,1284,1284,MA0421,1,False,monitoring_station,0399 | 0421,2
+massachusetts-wildlife_MA0422,2255,2255,MA0422,1,False,monitoring_station,0422 | 0455,2
+massachusetts-wildlife_MA0423,3081,3081,MA0423,1,False,monitoring_station,0423 | 0475,2
+massachusetts-wildlife_MA0424,1689,1689,MA0424,1,False,monitoring_station,0424 | 0457,2
+massachusetts-wildlife_MA0425,2734,2734,MA0425,1,False,monitoring_station,0425 | 0473,2
+massachusetts-wildlife_MA0426,2466,2466,MA0426,1,False,monitoring_station,0426 | 0456,2
+massachusetts-wildlife_MA0427,2021,2021,MA0427,1,False,monitoring_station,0427 | 0459,2
+massachusetts-wildlife_MA0428,2598,2598,MA0428,1,False,monitoring_station,0428 | 0470,2
+massachusetts-wildlife_MA0429,2693,2693,MA0429,1,False,monitoring_station,0429,1
+massachusetts-wildlife_MA0430,1709,1709,MA0430,1,False,monitoring_station,0430,1
+massachusetts-wildlife_MA0430b,993,993,MA0430b,1,False,monitoring_station,0430,1
+massachusetts-wildlife_MA0431,2935,2935,MA0431,1,False,monitoring_station,0431,1
+massachusetts-wildlife_MA0432,5432,5432,MA0432,1,False,monitoring_station,0432,1
+massachusetts-wildlife_MA0433,2634,2634,MA0433,1,False,monitoring_station,0433,1
+massachusetts-wildlife_MA0434,2617,2617,MA0434,1,False,monitoring_station,0434 | 0476,2
+massachusetts-wildlife_MA0435,2102,2102,MA0435,1,False,monitoring_station,0435,1
+massachusetts-wildlife_MA0436,983,983,MA0436,1,False,monitoring_station,0436,1
+massachusetts-wildlife_MA0437,561,561,MA0437,1,False,,0437,1
+massachusetts-wildlife_MA0438,1423,1423,MA0438,1,False,monitoring_station,0438,1
+massachusetts-wildlife_MA0439,535,535,MA0439,1,False,monitoring_station,0439,1
+massachusetts-wildlife_MA0440,3064,3064,MA0440,1,False,monitoring_station,0440,1
+massachusetts-wildlife_MA0441,478,478,MA0441,1,False,monitoring_station,0441,1
+massachusetts-wildlife_MA0442,862,862,MA0442,1,False,monitoring_station,0442,1
+massachusetts-wildlife_MA0443,1562,1562,MA0443,1,False,monitoring_station,0443 | 0465,2
+massachusetts-wildlife_MA0444,6635,6635,MA0444,1,False,monitoring_station,0444 | 0458,2
+massachusetts-wildlife_MA0445,3087,3087,MA0445,1,False,monitoring_station,0445,1
+massachusetts-wildlife_MA0446,1733,1733,MA0446,1,False,monitoring_station,0446,1
+massachusetts-wildlife_MA0447,3413,3413,MA0447,1,False,monitoring_station,0444 | 0447 | 0454,3
+massachusetts-wildlife_MA0448,2122,2122,MA0448,1,False,monitoring_station,0448,1
+massachusetts-wildlife_MA0449,1464,1464,MA0449,1,False,monitoring_station,0449,1
+massachusetts-wildlife_MA0450,828,828,MA0450,1,False,monitoring_station,0450,1
+massachusetts-wildlife_VTDOME01,92,92,VTDOME01,1,False,monitoring_station,0479,1
+massachusetts-wildlife_VTDOME02,287,287,VTDOME02,1,False,monitoring_station,0405,1

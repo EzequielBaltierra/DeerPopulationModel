@@ -1,0 +1,14 @@
+checkpoint,path,status,canonical
+Early frozen CNN,.local-archive\models\first_frame_2028\frozen.pt,evaluated,Early frozen CNN
+Early fine-tuned CNN,.local-archive\models\first_frame_2028\fine_tuned.pt,evaluated,Early fine-tuned CNN
+Early burst-trained head,.local-archive\models\sequence_2028\frozen_sequence.pt,evaluated,Early burst-trained head
+Burst-trained LR 0.001,.local-archive\models\sequence_lr_tuning_2028_final\checkpoints\frozen_sequence_lr_0p001.pt,evaluated,Burst-trained LR 0.001
+Burst-trained LR 0.003,.local-archive\models\sequence_lr_tuning_2028_final\checkpoints\frozen_sequence_lr_0p003.pt,identical weights,Early burst-trained head
+Web release (LR 0.010),models\release\checkpoint.pt,evaluated,Web release (LR 0.010)
+Burst-trained LR 0.010 archive,.local-archive\models\sequence_lr_tuning_2028_final\checkpoints\frozen_sequence_lr_0p010.pt,identical weights,Web release (LR 0.010)
+Frozen head control,.local-archive\models\final_block_comparison_2028\frozen_head_control.pt,evaluated,Frozen head control
+Matched final-block fine-tune,.local-archive\models\final_block_comparison_2028\final_block_fine_tuned.pt,evaluated,Matched final-block fine-tune
+Consolidation rerun,.local-archive\models\consolidation_first_pass\checkpoint.pt,identical weights,Web release (LR 0.010)
+"Expanded 4,000 MA",models\final_2028\checkpoint.pt,evaluated,"Expanded 4,000 MA"
+"Mixed 3,000 MA + 1,000 NH",models\ma_nh_2028\checkpoint.pt,evaluated,"Mixed 3,000 MA + 1,000 NH"
+Wider crop checkpoint,data\cache\crop_comparison_2028\alternative.pt,evaluated,Wider crop checkpoint

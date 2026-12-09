@@ -1,0 +1,93 @@
+{
+  "seed": 2028,
+  "torch": "2.9.1+cpu",
+  "torchvision": "0.24.1+cpu",
+  "weights": "IMAGENET1K_V1",
+  "batch_size": 32,
+  "threads": 6,
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss",
+  "weight_decay": 0.01,
+  "frozen_lr": 0.003,
+  "fine_tuned_lr": 0.0001,
+  "threshold_grid": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "input_counts": {
+    "train": {
+      "other_animal": 600,
+      "empty": 594,
+      "deer": 1198
+    },
+    "validation": {
+      "empty": 586,
+      "other_animal": 72,
+      "deer": 88
+    }
+  },
+  "inputs_sha256": {
+    "station_split.csv": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331",
+    "images.csv": "42b5fbb07ceb12d94f4b72d187e1fa6fe6b62e7e5fdd896e63af8fd2331143c9",
+    "model_download_report.csv": "e4e398a763a04b3d5438df3fe844f21ec3004e40087cb42cbe117a4b53517501"
+  },
+  "frozen_validation": {
+    "model": "frozen",
+    "epoch": 25,
+    "learning_rate": 0.003,
+    "train_loss": 0.46603519382285435,
+    "training_seconds": 0.1322256999999354,
+    "validation_seconds": 0.006512599999950908,
+    "threshold": 0.75,
+    "precision": 0.5964912280701754,
+    "recall": 0.38636363636363635,
+    "f1": 0.4689655172413793,
+    "accuracy": 0.8967828418230563,
+    "tp": 34,
+    "fp": 23,
+    "fn": 54,
+    "tn": 635
+  },
+  "fine_tuned_validation": {
+    "model": "fine_tuned",
+    "epoch": 4,
+    "learning_rate": 0.0001,
+    "train_loss": 0.4425658587627985,
+    "training_seconds": 1.0653361999999333,
+    "validation_seconds": 0.10074450000001889,
+    "threshold": 0.75,
+    "precision": 0.5573770491803278,
+    "recall": 0.38636363636363635,
+    "f1": 0.4563758389261745,
+    "accuracy": 0.8914209115281502,
+    "tp": 34,
+    "fp": 27,
+    "fn": 54,
+    "tn": 631
+  },
+  "timing_seconds": {
+    "prepare_features": 670.9178759,
+    "frozen_training": 4.5931272999994235,
+    "frozen_validation": 0.1835799999998926,
+    "fine_tuned_training": 6.0542361999998775,
+    "fine_tuned_validation": 0.5652317999999923,
+    "elapsed": 695.0351745
+  }
+}

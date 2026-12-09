@@ -1,0 +1,16 @@
+{
+  "device": "cpu",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "platform": "Windows",
+  "threads": 4,
+  "torch": "2.9.1+cpu",
+  "transform": "center_crop",
+  "checkpoint": "models/release/checkpoint.pt",
+  "checkpoint_sha256": "5bf78a69b70f6f022a1a259bc73c21997bb0bc738a8b15344893028bf94a09b2",
+  "threshold": 0.8,
+  "seed": 2028,
+  "warmup_requests_per_frame_count": 8,
+  "requests_per_frame_count": 40,
+  "decode_to_decision": "local image open and RGB decode, transform, model, max, threshold",
+  "model_only": "prepared pixel tensors, model, max, threshold"
+}

@@ -1,0 +1,18 @@
+{
+  "selected_transform": "center_crop",
+  "selection": "validation F1, then precision",
+  "seed": 2028,
+  "learning_rate": 0.01,
+  "epoch_limit": 25,
+  "batch_size": 32,
+  "weight_decay": 0.01,
+  "inputs_sha256": {
+    "model_images": "d501d0c194c5945fd34b335f848b97f4720884f5f5e46d8835260d5fb5f1eafd",
+    "verified_frames": "983ab7f8c85aef30c7b5f442dfe20571d4002e7df53f25e275884d41bcc3791e",
+    "station_split": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331"
+  },
+  "train_sequences": 2392,
+  "validation_sequences": 746,
+  "alternative_preparation_seconds": 643.8692126999995,
+  "alternative_transform": "trim top 3% and bottom 6%; resize to fit 224; pad to square"
+}

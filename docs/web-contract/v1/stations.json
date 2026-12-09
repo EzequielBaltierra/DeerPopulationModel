@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "stations": [
+    {
+      "id": "MA0399",
+      "timelineUrl": "./api/stations/MA0399",
+      "equipmentIds": [
+        "0399",
+        "0443"
+      ],
+      "historyCount": 101,
+      "reservedCount": 6
+    },
+    {
+      "id": "MA0404",
+      "timelineUrl": "./api/stations/MA0404",
+      "equipmentIds": [
+        "0404",
+        "0453",
+        "0474"
+      ],
+      "historyCount": 108,
+      "reservedCount": 6
+    },
+    {
+      "id": "MA0414",
+      "timelineUrl": "./api/stations/MA0414",
+      "equipmentIds": [
+        "0414",
+        "0461"
+      ],
+      "historyCount": 76,
+      "reservedCount": 6
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "dataset": "usda-green-mountain-nf-vol1",
+  "seed": 2028,
+  "annotations_sha256": "b3d538d3e1298f5ac27d06a1541168c4eaf0707a1b79a0cfa4dcfd4e7dd5f685",
+  "eligible_class_counts": {
+    "deer": 1385,
+    "other_animal": 3542,
+    "empty": 4268
+  },
+  "requested_class_counts": {
+    "deer": 139,
+    "other_animal": 372,
+    "empty": 389
+  },
+  "evaluated_class_counts": {
+    "deer": 138,
+    "other_animal": 372,
+    "empty": 387
+  },
+  "evaluated_locations": 63,
+  "download": {
+    "images": 2632,
+    "statuses": {
+      "downloaded": 2629,
+      "failed": 3
+    },
+    "total_bytes": 5477960721,
+    "sequences": 900,
+    "complete_sequences": 897,
+    "elapsed_seconds": 141.33,
+    "coverage": [
+      {
+        "split": "test",
+        "requested_images": 2632,
+        "verified_images": 2629,
+        "requested_sequences": 900,
+        "complete_sequences": 897,
+        "sequences_with_first_frame": 899,
+        "complete_deer_sequences": 138,
+        "complete_other_animal_sequences": 372,
+        "complete_empty_sequences": 387,
+        "verified_bytes": 5477960721
+      }
+    ]
+  },
+  "checkpoint_sha256": {
+    "frozen.pt": "5ec699001af8056569770810df3079c719365d4607ebb54226a595c80a07f8fe",
+    "fine_tuned.pt": "6e6cc2afc3d7da0f14b2f01aa76e2d32248959b74c76ff8daff275daf497ee06",
+    "frozen_sequence.pt": "d0ad753eccbb0017b3b25b810048bf04e23bb428b1f7b2f24c797d9d4ce4cb72"
+  },
+  "massachusetts_metrics_sha256": "89bee614668feacef60ae91cd4c547b2c3d616eeed42441d27fb418f9a8b7e38",
+  "elapsed_seconds": 591.17
+}

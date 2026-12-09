@@ -1,0 +1,22 @@
+{
+  "seed": 2028,
+  "inputs_sha256": {
+    "station_split.csv": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331",
+    "images.csv": "42b5fbb07ceb12d94f4b72d187e1fa6fe6b62e7e5fdd896e63af8fd2331143c9",
+    "model_download_report.csv": "e4e398a763a04b3d5438df3fe844f21ec3004e40087cb42cbe117a4b53517501"
+  },
+  "train_sequences": 2392,
+  "validation_sequences": 746,
+  "epoch_limit": 25,
+  "learning_rate": 0.003,
+  "weight_decay": 0.01,
+  "threshold": 0.75,
+  "selected_epoch": 23,
+  "batch_size": 32,
+  "timing_seconds": {
+    "prepare": 385.6093332999999,
+    "training": 2.826957400000083,
+    "validation": 0.15703919999805294,
+    "elapsed": 392.0290636000004
+  }
+}

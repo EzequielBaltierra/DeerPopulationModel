@@ -1,0 +1,24 @@
+{
+  "seed": 2028,
+  "learning_rate": 0.01,
+  "batch_size": 32,
+  "epoch_budget": 25,
+  "weight_decay": 0.01,
+  "controls": "class quotas, split, model, seed, optimizer, epoch budget",
+  "ma_inputs_sha256": {
+    "model_images": "3b010a8b6dcdbbe8f6937fdc9a49256567e78ac4c2d7081ad9d528ac111c134d",
+    "verified_frames": "a649e9660fa0e011577facabb2ee3463910b1ac5e8443bb62cdb36fb971c1b14",
+    "station_split": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331"
+  },
+  "nh_manifest_sha256": "0eb92179719d1481a47488eb49952f6f396e53bcdaf588a63da0524942e466a5",
+  "vermont_manifest_sha256": "4b4898fd4cdc5a19571b35fa3c266d31feaabb7d301f42b950cf495ca07ed61b",
+  "control_checkpoint_sha256": "0fc5f50929da4c05bfffd0f8ae4d6935ad4b82d345224ac8fbb68d9e0ed2779f",
+  "mixed_checkpoint_sha256": "280a50c8104c1fbe0fc402d0d6e5a4ef8048db9c8c237d5af3811240375fbc21",
+  "control_ma_sequences": 4000,
+  "control_ma_frames": 8215,
+  "mixed_ma_sequences": 3000,
+  "mixed_ma_frames": 6149,
+  "nh_sequences": 1000,
+  "nh_frames": 2281,
+  "nh_locations": 86
+}

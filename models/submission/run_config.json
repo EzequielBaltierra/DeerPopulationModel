@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "seed": 2028,
+  "inputs_sha256": {
+    "station_split.csv": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331",
+    "images.csv": "42b5fbb07ceb12d94f4b72d187e1fa6fe6b62e7e5fdd896e63af8fd2331143c9",
+    "model_download_report.csv": "e4e398a763a04b3d5438df3fe844f21ec3004e40087cb42cbe117a4b53517501"
+  },
+  "weights": "IMAGENET1K_V1",
+  "source_run": "frozen_sequence_lr_0p010",
+  "initial_head_sha256": "cd1193101172a972311ae0512a1c3c9b3b927a35df39509c105fee2998b6330f",
+  "torch": "2.9.1+cpu",
+  "threads": 6,
+  "batch_size": 32,
+  "learning_rate": 0.01,
+  "epochs": 25,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss on maximum frame logit",
+  "final_block_batch_norm": "fixed running statistics",
+  "train_sequences": 2392,
+  "validation_sequences": 746,
+  "checkpoint_selection": "highest validation deer F1; precision breaks ties",
+  "preparation_seconds": 5.270656299999246,
+  "completed_runs": [
+    "frozen_head_control",
+    "final_block_fine_tuned"
+  ],
+  "gradient_and_padding_check": {
+    "sequences": 32,
+    "frames": 68,
+    "logit_shape": [
+      32
+    ],
+    "loss": 0.6843711733818054,
+    "padding_invariant": true
+  },
+  "elapsed_seconds": 120.68221989999802,
+  "selected_epoch": 2,
+  "threshold": 0.8,
+  "parameters": {
+    "final_cnn_block": 56448,
+    "head": 577,
+    "frozen_earlier_cnn": 870560
+  },
+  "checkpoint_sha256": "af52cf853ed748decac7a7d3af125930af7567d6f8cf734978a701b322194281",
+  "original_checkpoint_sha256": "6fc973df4ccccfddcbfefc8a98f6d947659e232647edbee7555335768320fc78",
+  "evaluation_selection": "equal-weight Massachusetts/Vermont average precision"
+}

@@ -1,0 +1,41 @@
+{
+  "lila_dataset": "massachusetts-wildlife",
+  "lila_massachusetts_images": 143321,
+  "files": [
+    {
+      "path": "raw/ammonitor-camera-traps.zip",
+      "source_url": "https://lilawildlife.blob.core.windows.net/lila-wildlife/ammonitor-camera-traps/ammonitor-camera-traps.zip",
+      "bytes": 44655982,
+      "sha256": "b3d538d3e1298f5ac27d06a1541168c4eaf0707a1b79a0cfa4dcfd4e7dd5f685",
+      "rows": 1858251
+    },
+    {
+      "path": "raw/MAWildlifemonitoring/media.csv",
+      "source_url": "https://doi.org/10.5066/P13UNTFB",
+      "bytes": 15461579,
+      "sha256": "e3e8e03274045c611d173c8ef3423d694d1d499d742528df53e34c7bbad64bad",
+      "rows": 143321
+    },
+    {
+      "path": "raw/MAWildlifemonitoring/visits.csv",
+      "source_url": "https://doi.org/10.5066/P13UNTFB",
+      "bytes": 76625,
+      "sha256": "6e4392a89491e134caa26971106d49e149119da0c0686f7e9722ae8bd1b0559d",
+      "rows": 469
+    },
+    {
+      "path": "raw/MAWildlifemonitoring/locations.csv",
+      "source_url": "https://doi.org/10.5066/P13UNTFB",
+      "bytes": 10485,
+      "sha256": "88ec99f89d741eeb5eb8d69164183a770aa1f60b291c673b8d1356498f942750",
+      "rows": 80
+    },
+    {
+      "path": "raw/MAWildlifemonitoring/equipment.csv",
+      "source_url": "https://doi.org/10.5066/P13UNTFB",
+      "bytes": 4186,
+      "sha256": "c7a54dcf85eaed08b6fe68fcb0518e31cce9a4b4d58a781dd4d205cd19c3cb83",
+      "rows": 94
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": "af52cf853ed748decac7a7d3af125930af7567d6f8cf734978a701b322194281",
+  "inputs_sha256": {
+    "model_images": "d501d0c194c5945fd34b335f848b97f4720884f5f5e46d8835260d5fb5f1eafd",
+    "verified_frames": "983ab7f8c85aef30c7b5f442dfe20571d4002e7df53f25e275884d41bcc3791e",
+    "station_split": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331"
+  },
+  "download_report_sha256": "e4e398a763a04b3d5438df3fe844f21ec3004e40087cb42cbe117a4b53517501",
+  "test_sequences": 899,
+  "test_stations": 11
+}

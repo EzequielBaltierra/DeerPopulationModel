@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "seed": 2028,
+  "inputs_sha256": {
+    "model_images": "d501d0c194c5945fd34b335f848b97f4720884f5f5e46d8835260d5fb5f1eafd",
+    "verified_frames": "983ab7f8c85aef30c7b5f442dfe20571d4002e7df53f25e275884d41bcc3791e",
+    "station_split": "56f151d6b5c134a784aaad5f4e5fb235963fb927fcbdc2d17e0f5c4996000331"
+  },
+  "weights": "IMAGENET1K_V1",
+  "torch": "2.9.1+cpu",
+  "torchvision": "0.24.1+cpu",
+  "threads": 6,
+  "input_counts": {
+    "train_sequences": 2392,
+    "validation_sequences": 746,
+    "train_frames": 4921,
+    "validation_frames": 1682,
+    "max_frames_per_sequence": 3
+  },
+  "initialization": "one fresh Linear(576, 1) head shared by all runs",
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss on maximum frame logit",
+  "batch_size": 32,
+  "weight_decay": 0.01,
+  "epoch_limit": 25,
+  "learning_rates": [
+    0.001,
+    0.003,
+    0.01
+  ],
+  "checkpoint_selection": "highest validation deer F1; precision breaks ties",
+  "accuracy_cutoffs": "best validation accuracy across observed scores and best with FP <= 20",
+  "preparation_seconds": 1.7441111000007368,
+  "completed_runs": [
+    "frozen_sequence_lr_0p001",
+    "frozen_sequence_lr_0p003",
+    "frozen_sequence_lr_0p010"
+  ],
+  "selected_run_by_validation_f1": "frozen_sequence_lr_0p010",
+  "elapsed_seconds": 24.840703199995914
+}

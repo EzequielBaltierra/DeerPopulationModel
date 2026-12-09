@@ -1,0 +1,32 @@
+{
+  "scene": "Wendell Forest Simulated Terrain",
+  "cameraPlacements": "simulated",
+  "source": "USGS 3DEP Original Product Resolution, MA Western B24",
+  "sourceIndex": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/OPR/Projects/MA_Western_B24/MA_Western_1_B24/MA_Western_1_B24.vrt",
+  "sourceTiles": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/OPR/Projects/MA_Western_B24/MA_Western_1_B24/TIFF/USGS_OPR_MA_Western_B24_18TYN708711.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/OPR/Projects/MA_Western_B24/MA_Western_1_B24/TIFF/USGS_OPR_MA_Western_B24_18TYN709711.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/OPR/Projects/MA_Western_B24/MA_Western_1_B24/TIFF/USGS_OPR_MA_Western_B24_18TYN708713.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/OPR/Projects/MA_Western_B24/MA_Western_1_B24/TIFF/USGS_OPR_MA_Western_B24_18TYN709713.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/OPR/Projects/MA_Western_B24/MA_Western_1_B24/TIFF/USGS_OPR_MA_Western_B24_18TYN708714.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/OPR/Projects/MA_Western_B24/MA_Western_1_B24/TIFF/USGS_OPR_MA_Western_B24_18TYN709714.tif"
+  ],
+  "boundsWestSouthEastNorth": [
+    708542,
+    4712780,
+    710542,
+    4714780
+  ],
+  "horizontalCRS": "NAD83(2011) / UTM zone 18N (EPSG:6347)",
+  "verticalDatum": "NAVD88, Geoid18 per USGS source mosaic",
+  "cellSizeMeters": 0.5,
+  "columns": 4000,
+  "rows": 4000,
+  "rowOrder": "north to south",
+  "bandUnits": "meters",
+  "heightMinMeters": 233.88479614257812,
+  "heightMaxMeters": 357.8127136230469,
+  "missingCells": 0,
+  "geoTiffBytes": 29509568,
+  "geoTiffSha256": "a3ecd8cf76cd19cdede5e0f67a43899dc4c2f43a4abdea79cdf919f1a95ec616"
+}

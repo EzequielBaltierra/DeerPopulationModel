@@ -1,0 +1,5 @@
+frames,scope,requests,median_ms,p95_ms
+1,decode_to_decision_ms,40,113.79105000000001,233.7463
+1,model_only_ms,40,16.1752,22.048
+3,decode_to_decision_ms,40,291.24795,562.8161
+3,model_only_ms,40,28.2409,35.2882

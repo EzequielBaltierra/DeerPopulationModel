@@ -1,0 +1,50 @@
+{
+  "images": 8560,
+  "statuses": {
+    "downloaded": 8519,
+    "failed": 19,
+    "reused_pilot": 22
+  },
+  "total_bytes": 15904132040,
+  "sequences": 4050,
+  "complete_sequences": 4037,
+  "elapsed_seconds": 404.16,
+  "coverage": [
+    {
+      "split": "test",
+      "requested_images": 1932,
+      "verified_images": 1931,
+      "requested_sequences": 900,
+      "complete_sequences": 899,
+      "sequences_with_first_frame": 899,
+      "complete_deer_sequences": 91,
+      "complete_other_animal_sequences": 81,
+      "complete_empty_sequences": 727,
+      "verified_bytes": 3985619137
+    },
+    {
+      "split": "train",
+      "requested_images": 4937,
+      "verified_images": 4926,
+      "requested_sequences": 2400,
+      "complete_sequences": 2392,
+      "sequences_with_first_frame": 2394,
+      "complete_deer_sequences": 1198,
+      "complete_other_animal_sequences": 600,
+      "complete_empty_sequences": 594,
+      "verified_bytes": 8892070800
+    },
+    {
+      "split": "validation",
+      "requested_images": 1691,
+      "verified_images": 1684,
+      "requested_sequences": 750,
+      "complete_sequences": 746,
+      "sequences_with_first_frame": 747,
+      "complete_deer_sequences": 88,
+      "complete_other_animal_sequences": 72,
+      "complete_empty_sequences": 586,
+      "verified_bytes": 3026442103
+    }
+  ]
+}
