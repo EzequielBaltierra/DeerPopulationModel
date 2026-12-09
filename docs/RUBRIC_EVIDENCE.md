@@ -4,7 +4,7 @@ The handout allows up to 15 Machine Learning selections, caps that category at 7
 
 ## Verified GitHub evidence
 
-The public `gh-pages` branch at `db6da26` contains the compiled viewer, recorded predictions from the selected final-block checkpoint, station timelines, evaluation statistics, and credits. The public `main` branch at `de19749` contains the earlier repository files. The current source, trained checkpoint, executed notebook, ML evidence, and revised scripts below are in the local submission tree. Use their repository paths as citations once the submission tree is published.
+The public `gh-pages` branch at `db6da26` contains the compiled viewer, recorded predictions from the selected final-block checkpoint, station timelines, evaluation statistics, and credits. The course source, trained checkpoint, executed notebook, ML evidence, and revised scripts are published on [GitHub main at `40ca026`](https://github.com/EzequielBaltierra/DeerPopulationModel/tree/40ca026334d27bb59d3bfc05eefe85843c66ec03). The citations below are paths in the course repository.
 
 | Public functionality | Verified GitHub citation |
 | --- | --- |
@@ -23,7 +23,7 @@ Prior work demonstrates that CNNs can help review large camera-trap datasets and
 
 ## Machine Learning
 
-These 15 candidates total **84 raw points** before the **73-point cap** and before grading. The 14 candidates other than the web claim total 74. The citations in this table refer to staged course files. The deployment row identifies the public evidence separately.
+These 15 candidates total **84 raw points** before the **73-point cap** and before grading. The 14 candidates other than the web claim total 74. The deployment row distinguishes the public replay from local fresh inference for grading.
 
 | Handout item | Points | Evidence to cite |
 | --- | ---: | --- |
